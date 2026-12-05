@@ -1,22 +1,23 @@
 {
   "product": "MostaqbalWatan",
-  "version": "1.21.0",
+  "version": "2.0.0",
   "date": "2026-12-05",
   "channel": "stable",
   "minSupported": "1.17.0",
   "notes": [
-    "إخفاء رابط مصدر التحديثات وزر النسخ من واجهة البرنامج",
-    "الإبقاء على عرض الإصدار الحالي وآخر إصدار متاح",
-    "بقاء الفحص والتثبيت التلقائي كما هو",
+    "إضافة أزرار طباعة وعرض وتعديل لكل خطاب طلب دم",
+    "معاينة الخطاب قبل الطباعة",
+    "تعديل الخطاب المحفوظ مع تحديث بيانات المريض",
+    "تحسين عرض جدول خطابات الدم",
     "الحفاظ الكامل على بيانات المستخدم"
   ],
-  "package": "mostaqbal-watan-1.21.0.zip",
-  "sha256": "62b19e9e18cce95c61b78433466779a7a6b906389fa351d792674ff120db01e8",
-  "size": 4097076,
+  "package": "mostaqbal-watan-2.0.0.zip",
+  "sha256": "d6797827138b1a66f6ffd32cea145520651f7bf25ce680b19bf234a3c6d0c07f",
+  "size": 4097955,
   "files": {
     "main.js": "1f12d921b3f7fd3f4ffb3aec3fa5b81ef6f080ef8fd7f260023d6e3a7874a02f",
     "preload.js": "d84827b3b198eb414fd88889c589ac068231040e4acdc87cddff76c7c30a1adf",
-    "package.json": "948c9c5ec2394465b6bfb7c2f2d1c3b187867d62db53415e58187fed0ffd2474",
+    "package.json": "5ea56e35b69947b35a4d5d267d2bf77b0ed49e964bae3c776615e3299106f1c0",
     "update-config.json": "431c0d502d9be98ba968b0a97db1ce0b30655b2e6b061bd609ca7c14e8ae10bd",
     "lib/updater.js": "a3f5741b9a68baaaf29cf41ba89cfee74314fcb416c5e0df3af4d0f87ab8089d",
     "lib/zip.js": "5b0cfc92dbe8c8f6ea1bcbe36a7327b712295e3d045ab3e0b74d0391601cf5f0",
@@ -34,12 +35,12 @@
     "app/fonts/SLXVc1nY6HkvangtZmpQdkhzfH5lkSscQyyS4J0.woff2": "748022f50c427456ad66031e855349be3448ee1f05a5f1eb59574ebe0c686749",
     "app/fonts/SLXVc1nY6HkvangtZmpQdkhzfH5lkSscRiyS.woff2": "82c13cbd1352d76e97c3d335caa912ae68fecdc3949a43cf8d149eb892384c1b",
     "app/fonts/SLXVc1nY6HkvangtZmpQdkhzfH5lkSscSCyS4J0.woff2": "da6ada83c3a87c2f0211325dc0a123702e1d4a940958b3e943ac4f37b31d5371",
-    "app/index.html": "742eb65e5679373f237b7ed331477df1d62f0597f9309a209c5e79e2eb19e6a7",
+    "app/index.html": "121b5cda4774c83bb8527aa55b98d30edf929381c589afe3c1c409c6189183e8",
     "app/M-Watan.png": "5649e15f095412caff6d2397d9789536ac0b792ac0c3d4f512c73680a118da56",
     "app/mostaqbal-watan-logo-animated.html": "6cceedbc66fc284b6ea369cbc4b760b0714ae4d73ac3cf7b5b188f6205fab414",
     "app/SeniorPro.png": "fd349d21988f88df959c3345094b0cc549d7c9f32262f6c9c7aebc6611410113",
-    "app/version.json": "522d6e9fe4e0967c95a4a0873581c645482e12488d1d1bb3c51ceaeefb5d798a",
+    "app/version.json": "d41b7d61b8fe14de5cd1d6a6400e684353e19f0351b5bfed24e1f2f79e191566",
     "app/watan.css": "ce1a54de8c990d47807d90c760c5c25149b248b78b65f9eb4052f801caf72999"
   },
-  "signature": "3zrFMqOm5NvNI4k+F10FzJIsBaDRYOnkKLIf+n4jU/Ly453F17GxWmsj63axtv/rGfXN0efIP8OUUWklESflBg=="
+  "signature": "HgmGExvc5mD6iS3tyTQgsN4EDRrU1J/TcWMJjmvcZE4Gg6gmQmPZnoolwT2VVP51o6WiG1gVt6dXJIiz3iH6CA=="
 }
