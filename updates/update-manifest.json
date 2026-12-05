@@ -11,10 +11,10 @@
     "الحفاظ على بيانات المستخدم"
   ],
   "package": "mostaqbal-watan-1.18.0.zip",
-  "sha256": "8ae71e7d6e109452ab99de5dee63eca98fdac28c1a420595b905160dafcfeed8",
+  "sha256": "2787f786c754e060989a7c74a1879aed29f63f944fbd563d44d875918bfca8e7",
   "size": 4095995,
   "files": {
-    "main.js": "4ca5afaa748a0ad18fdb3d361d028fe1b139da405015d7ce14e994813d1d3a02",
+    "main.js": "1f12d921b3f7fd3f4ffb3aec3fa5b81ef6f080ef8fd7f260023d6e3a7874a02f",
     "preload.js": "d84827b3b198eb414fd88889c589ac068231040e4acdc87cddff76c7c30a1adf",
     "package.json": "f9ef818adf6f721e74874c3d385f3023aefe65e5d674b2b56ab90c3470bd558b",
     "update-config.json": "431c0d502d9be98ba968b0a97db1ce0b30655b2e6b061bd609ca7c14e8ae10bd",
@@ -41,5 +41,5 @@
     "app/version.json": "c17662668ac6a15a7db2df5cb2a5b16a86e2209b5272c24395a3c70f56befef8",
     "app/watan.css": "ce1a54de8c990d47807d90c760c5c25149b248b78b65f9eb4052f801caf72999"
   },
-  "signature": "ykiy1naOx1SiePUL+FNjLTq65bck/EksfgqqF20jHQpukU+aZuEjNaVITeCKWbI6kfb8zm0a2FgDHnpU3nnIDw=="
+  "signature": "1ZC8fmfm0FU4enF14pLCUjXXXqmXWvmHY7+ytqFOdS1q75rmIaC6neU9WFG5+uMI0ciC8dlMra+3//u1XWsGCQ=="
 }
